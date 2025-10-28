@@ -8,6 +8,7 @@ import { UserService } from './user/user.service';
 import { TaskService } from './task/task.service';
 import { UserModule } from './user/user.module';
 import { TaskModule } from './task/task.module';
+import { AuthModule } from './auth/auth.module';
 
 
 
@@ -25,6 +26,7 @@ import { TaskModule } from './task/task.module';
     
     UserModule,
     TaskModule,
+    AuthModule,
     
   ],
   controllers: [AppController],

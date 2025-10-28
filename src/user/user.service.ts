@@ -15,9 +15,9 @@ export class UserService {
       });  
     }
 
-    async findone(id:number):Promise<User|null>{
+    async findone(email:string):Promise<User|null>{
         return this.userrepo.findOne({
-            where:{id},
+            where:{email},
             relations:['tasks']
         });
     }

@@ -13,8 +13,8 @@ export class UserController {
         return this.userservice.findall();
     }
 
-    @Get(':id')
-    findone(@Param('id') param:number):Promise<User|null>{
+    @Get(':email')
+    findone(@Param('email') param:string):Promise<User|null>{
         return this.userservice.findone(param)
     }
 
